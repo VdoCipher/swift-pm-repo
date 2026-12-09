@@ -3,3 +3,6 @@
 /Packages
 /*.xcodeproj
 xcuserdata/
+
+# Release binaries are served from S3 (see Package.swift), never from this repo.
+*.xcframework.zip
