@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VdoFramework",
-            url: "https://vdocipher.s3.amazonaws.com/archive/VdoFramework-2.9.4.xcframework.zip",
-            checksum: "85f7c5801a12d04bbacc6ff8a8cd940dfcbe5e17a0ed630e8590262afb17effc"
+            url: "https://vdocipher.s3.amazonaws.com/archive/VdoFramework-3.0.0.xcframework.zip",
+            checksum: "4eb9fc5671b227407f7c6456edf0e7bdd2ec020029a1959aea72e65a6345cd8c"
         )
     ]
 )
